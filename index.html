@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NewsBank | India & World Current Affairs</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="NewsBank home">
+        <span class="clock-mark" aria-hidden="true">
+          <span class="clock-hand hour"></span>
+          <span class="clock-hand minute"></span>
+        </span>
+        <span>NewsBank</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#world">Global Current Affairs</a>
+        <a href="#india">India Current Affairs</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero-section">
+      <div class="hero-media" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1800&q=80" alt="">
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">India and world desk</p>
+          <h1>Welcome to start knowing about politics of India and the world.</h1>
+          <p class="hero-text">
+            Follow current affairs, civic decisions, global diplomacy, elections, policy moves, and the public stories shaping tomorrow.
+          </p>
+          <div class="hero-actions" aria-label="Quick links">
+            <a class="primary-action" href="#latest">Read today</a>
+          </div>
+        </div>
+
+        <aside class="live-panel reveal" aria-label="Live newsroom pulse">
+          <div class="globe-wrap" aria-hidden="true">
+            <span class="globe"></span>
+            <span class="orbit orbit-one"></span>
+            <span class="orbit orbit-two"></span>
+          </div>
+          <p class="panel-kicker">NewsBank watch</p>
+          <h2>Current affairs in globe and India</h2>
+          <div class="pulse-row">
+            <span class="pulse-dot"></span>
+            <span id="todayLabel">Loading today</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="ticker-band" aria-label="News ticker">
+      <div class="ticker-track">
+        <span>Parliament watch</span>
+        <span>World diplomacy</span>
+        <span>Election updates</span>
+        <span>Public policy</span>
+        <span>Markets and society</span>
+        <span>Climate affairs</span>
+      </div>
+    </section>
+
+    <section id="latest" class="section-block">
+      <div class="container section-heading">
+        <div>
+          <p class="eyebrow">Daily filter</p>
+          <h2>Top stories by date</h2>
+        </div>
+        <form class="filter-bar" id="filterForm" aria-label="Filter news">
+          <label for="dateFilter">Specific day</label>
+          <input type="date" id="dateFilter" name="dateFilter">
+          <select id="categoryFilter" name="categoryFilter" aria-label="Filter by category">
+            <option value="all">All news</option>
+            <option value="india">India</option>
+            <option value="world">World</option>
+          </select>
+          <button type="button" id="todayButton">Today</button>
+        </form>
+      </div>
+
+      <div class="container">
+        <div class="section-meta">
+          <p id="resultSummary">Stories loading...</p>
+          <div class="view-switch" aria-label="News category shortcuts">
+            <button class="chip active" type="button" data-category-shortcut="all">All</button>
+            <button class="chip" type="button" data-category-shortcut="world">Globe</button>
+            <button class="chip" type="button" data-category-shortcut="india">India</button>
+          </div>
+        </div>
+        <div class="news-grid" id="newsGrid" aria-live="polite"></div>
+        <p class="empty-state" id="emptyState" hidden>No stories for this date yet.</p>
+      </div>
+    </section>
+
+    <section id="world" class="section-block world-band">
+      <div class="container split-heading">
+        <div>
+          <p class="eyebrow">Global current affairs</p>
+          <h2>Current affairs in globe</h2>
+        </div>
+        <p>Diplomacy, world politics, global economy, climate decisions, and international public life.</p>
+      </div>
+      <div class="container feature-strip" id="worldStrip"></div>
+    </section>
+
+    <section id="india" class="section-block india-band">
+      <div class="container split-heading">
+        <div>
+          <p class="eyebrow">India current affairs</p>
+          <h2>Current affairs in India</h2>
+        </div>
+        <p>Parliament, elections, governance, policy, state affairs, and public voices across India.</p>
+      </div>
+      <div class="container feature-strip" id="indiaStrip"></div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#home" aria-label="NewsBank home">
+        <span class="clock-mark" aria-hidden="true">
+          <span class="clock-hand hour"></span>
+          <span class="clock-hand minute"></span>
+        </span>
+        <span>NewsBank</span>
+      </a>
+      <p>India and world current affairs.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
